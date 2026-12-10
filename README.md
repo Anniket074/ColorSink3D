@@ -1,8 +1,20 @@
+<div align="center">
+
 # Color Sink 3D
 
-A casual 3D puzzle game: drag the hole to swallow the matching colored objects while avoiding obstacles. Built as a standalone Unity project.
+**Swallow the right colours. Clear the arena.**
 
-![Gameplay](docs/gameplay.png)
+A casual 3D puzzle built in Unity 6 — drag the hole, sink the matching objects, and clear 30 hand-authored levels.
+
+[![Unity 6000.4.8f1](https://img.shields.io/badge/Unity-6000.4.8f1-000000?logo=unity&logoColor=white)](https://unity.com/releases/editor/whats-new/6000.4.8)
+[![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20Android-2ea44f)](#build)
+[![Genre](https://img.shields.io/badge/Genre-Casual%20Puzzle-8a2be2)](#gameplay)
+
+<img src="docs/media/preview.gif" alt="Color Sink 3D gameplay preview" width="300">
+
+[▶ Watch the full trailer (MP4)](docs/media/ColorSink3d.mp4) · [Gameplay still](docs/gameplay.png)
+
+</div>
 
 ## Gameplay
 
@@ -84,4 +96,9 @@ docs/              # Screenshots
 
 ## Author
 
-Anniket
+Anniket Prajapati — [GitHub](https://github.com/Anniket074) · [Portfolio](https://portfolio-web-pi-inky.vercel.app)
+
+## More from the collection
+
+- [Number Drop 3D](https://github.com/Anniket074/NumberDrop3D)
+- [Paint Roller 3D](https://github.com/Anniket074/PaintRoller3D)
